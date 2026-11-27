@@ -1,0 +1,6 @@
+{
+  "name": "QAKQİLİ ULTRA",
+  "description": "Next-Generation Multimodal Artificial Intelligence Platform by Qəhrəmanov Sübhan",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
